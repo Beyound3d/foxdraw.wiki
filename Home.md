@@ -9,8 +9,8 @@ Liveblocks.io offers developers a comprehensive toolkit for integrating real-tim
 [check](https://liveblocks.io/)
 
 ## **featured**
-Live time collaboration
-Secure
+- Live time collaboration
+- Secure
 
 
 
