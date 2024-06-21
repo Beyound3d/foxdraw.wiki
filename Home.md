@@ -3,33 +3,33 @@
 
 ![foxdraw](https://github.com/Beyound3d/foxdraw/assets/129869652/303147e9-040f-4be7-87e5-905d2563647b)
 
-## **Services include** 
+## 👨‍💻**Services include** 
 - **liveblock**-
 Liveblocks.io offers developers a comprehensive toolkit for integrating real-time collaborative features into their products swiftly, enabling the creation of immersive and interactive experiences. With easy-to-use APIs and tools, Liveblocks.io empowers developers to build seamless collaborative functionalities in minutes, enhancing user engagement and productivity.
 [check](https://liveblocks.io/)
 
-## **featured**
+## 👧🏻**featured**
 - Live time collaboration
 - Secure
 
-## **Overview of Technology used in Foxdraw**
+## 🌌**Overview of Technology used in Foxdraw**
   ### Next.js
    A [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next- 
    app).
 
 ***Getting Started using Next.js Technology:***
 
-    First, run the development server:
+First, run the development server:
 
-   ```bash
+```bash
 npm run dev
 # or
 yarn dev
 # or
-pnpm dev
+npm dev
 # or
 bun dev
-   ```
+```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
